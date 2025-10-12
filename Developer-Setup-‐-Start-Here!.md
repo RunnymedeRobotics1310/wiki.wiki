@@ -30,33 +30,33 @@
 
 * Open the code folder you checked out in the previous step:
 
-<img width="1985" height="1625" alt="image" src="https://github.com/user-attachments/assets/a9301320-29ab-4580-89a5-1c07a5ad999c" />
+<img width="979" height="801" alt="CleanShot 2025-10-12 at 16 02 05" src="https://github.com/user-attachments/assets/4d284540-3639-4316-a3eb-2cb3e18b0387" />
 
-<img width="1965" height="1617" alt="image" src="https://github.com/user-attachments/assets/7321d1b8-ca2f-4caa-949f-c5cfec38dcd1" />
+<img width="812" height="522" alt="CleanShot 2025-10-12 at 16 02 29" src="https://github.com/user-attachments/assets/c059d7be-8502-40ab-9c89-0981d8567f18" />
 
 * Trust the Documents folder, and exclude from Microsoft Defender:
 
-<img width="1597" height="620" alt="image" src="https://github.com/user-attachments/assets/e4f8cea6-3fe0-48ca-8353-d2f3c2f0e271" />
+<img width="788" height="301" alt="CleanShot 2025-10-12 at 16 02 45" src="https://github.com/user-attachments/assets/f57d773b-ffdc-49bc-b6e9-655ca9439f53" />
 
 * After it opens, you'll need to update and plugins that need updating, from the Gear icon on the top bar:
 
-<img width="1137" height="1020" alt="image" src="https://github.com/user-attachments/assets/6f8a3dbb-0fd6-401a-a270-0e43a5272d12" />
+<img width="565" height="504" alt="CleanShot 2025-10-12 at 16 03 03" src="https://github.com/user-attachments/assets/31310ee7-857b-4ff0-b58d-83fbfff9c811" />
 
 * Enable auto-update and click update.  After you apply this, you will be prompted to restart the IDE.
 
-<img width="1990" height="1510" alt="image" src="https://github.com/user-attachments/assets/e37ca3ed-76c2-4f87-871e-efa231eb8849" />
+<img width="993" height="747" alt="CleanShot 2025-10-12 at 16 03 22" src="https://github.com/user-attachments/assets/3b8325f9-cb72-4727-b945-fc5684a82197" />
 
 * After the restart, go back into Plugins and we will install a couple missing ones:
 
-<img width="1040" height="830" alt="image" src="https://github.com/user-attachments/assets/328c2b29-fc0c-4c09-8e03-6cb6d57f1b8c" />
+<img width="510" height="410" alt="CleanShot 2025-10-12 at 16 03 41" src="https://github.com/user-attachments/assets/e597697b-6440-41b8-9e98-bfcc823bffcf" />
 
 * Search for and Install the FRC plugin - if prompted to restart, don't yet.
 
-<img width="2450" height="1832" alt="image" src="https://github.com/user-attachments/assets/d69ff18b-d11e-4547-b54d-051f3b4a8d01" />
+<img width="1222" height="506" alt="CleanShot 2025-10-12 at 16 03 58" src="https://github.com/user-attachments/assets/6699b5be-c1b9-4243-bf58-4e7884117198" />
 
 * Search for and install the "google-java-format" plugin:
 
-<img width="2455" height="1845" alt="image" src="https://github.com/user-attachments/assets/36bd877e-43aa-4413-a795-f299624f2650" />
+<img width="1221" height="464" alt="CleanShot 2025-10-12 at 16 04 18" src="https://github.com/user-attachments/assets/6e3951b2-8368-43b9-bf27-88632c75bdc5" />
 
 * From the text in the README.md is a set of instructions you will need to put into Custom VM Options:
 
@@ -69,14 +69,14 @@
 --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED
 ```
 
-<img width="3467" height="1942" alt="image" src="https://github.com/user-attachments/assets/0871f76c-d847-4462-8b96-50fd101cd81d" />
+<img width="1714" height="963" alt="CleanShot 2025-10-12 at 16 04 37" src="https://github.com/user-attachments/assets/0873980a-1785-40e7-82c3-1a31986f8652" />
 
 * Save the VM options file, and now restart the IDE.
 
-<img width="1932" height="612" alt="image" src="https://github.com/user-attachments/assets/1744133d-164a-4bb9-a317-4d264f8270bd" />
+<img width="958" height="298" alt="CleanShot 2025-10-12 at 16 04 59" src="https://github.com/user-attachments/assets/bfa83afb-e178-41e6-93bb-94b21eb16560" />
 
 * From the top bar Gear Icon, select Settings, and go to Tools | Actions on Save, and enable Reformat Code and Optimize Imports:
 
-<img width="2470" height="1830" alt="image" src="https://github.com/user-attachments/assets/a6893503-223c-487c-9f77-6a83d5f361fd" />
+<img width="1223" height="912" alt="CleanShot 2025-10-12 at 16 05 18" src="https://github.com/user-attachments/assets/59b91b58-3c9e-45d2-a96e-72ae004c90d2" />
 
 * Setup is complete!
