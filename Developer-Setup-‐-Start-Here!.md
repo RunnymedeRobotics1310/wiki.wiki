@@ -1,6 +1,6 @@
 # Windows Machine Setup
 
-## Required Tools:
+## Required Tools
 
 1. [Install FRC Game Tools](https://www.ni.com/en/support/downloads/drivers/download.frc-game-tools.html)
 2. [Install WPILib](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) - Use the newest version available
@@ -9,7 +9,7 @@
 4. [Install IntelliJ IDEA](https://www.jetbrains.com/idea/download/other.html) - Latest version, "Windows x64 (exe)"
 5. [Install Git for Windows](https://git-scm.com/downloads/win) - Latest "Windows/x64 Setup"
 
-## Optional Tools:
+## Optional Tools
 
 1. [CTRE Phoenix Tuner X](https://apps.microsoft.com/detail/9nvv4pwdw27z) - This is used to configure any CTRE hardware on the robot (cancoders, pigeon2, Talon FX, etc)
 2. [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client) - Used to configure REV hardware like Spark MAX, Spark FLEX, etc
