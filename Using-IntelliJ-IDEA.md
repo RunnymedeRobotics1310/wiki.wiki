@@ -1,3 +1,17 @@
+# Sign into GitHub
+
+* If you don't already have a GitHub account, go to GitHub and signup.
+* On Teams, request to be added to the 2026_Programmers team.
+* If you have an account, make sure you're logged in on your browser
+
+* Go to Settings from the Gear icon on the top right bar
+* Go to Version Control | GitHub
+* Hit the "+" icon to add an account, and choose "Login with GitHub"
+
+<img width="982" height="723" alt="CleanShot 2025-10-12 at 16 30 28" src="https://github.com/user-attachments/assets/fe5835ab-ec06-42f9-a551-339fb0b04ec3" />
+
+* You will go through some redirects on the web and your account will be added to IntelliJ IDEA once you accept/complete.
+
 # How to Build and Deploy
 
 * The first time after you have opened a new project / checked out cocde, you will need to open the Gradle window and find both the `build` and `deploy` options - they're hidden in the gradle elephant icon:
