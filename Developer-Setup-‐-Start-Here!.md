@@ -13,6 +13,7 @@
 
 1. [CTRE Phoenix Tuner X](https://apps.microsoft.com/detail/9nvv4pwdw27z) - This is used to configure any CTRE hardware on the robot (cancoders, pigeon2, Talon FX, etc)
 2. [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client) - Used to configure REV hardware like Spark MAX, Spark FLEX, etc
+3. [Balena Etcher](https://docs.limelightvision.io/docs/resources/downloads#balena-etcher-flash-tool) - Used to update Limelight Vision firmware
 
 ## Checkout some code
 
