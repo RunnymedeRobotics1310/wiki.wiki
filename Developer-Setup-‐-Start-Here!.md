@@ -84,4 +84,9 @@
 
 <img width="711" height="599" alt="CleanShot 2025-10-12 at 20 04 50" src="https://github.com/user-attachments/assets/042ac810-321a-4a87-94a8-ceb9dfb59f62" />
 
+* Also enable google-java-format under Other Settings
+
+<img width="973" height="716" alt="CleanShot 2025-10-12 at 22 41 07" src="https://github.com/user-attachments/assets/d32737ff-5b4b-4877-b3e6-5d6ac5b226ce" />
+
+
 * Setup is complete!
