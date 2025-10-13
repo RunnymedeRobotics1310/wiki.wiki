@@ -2,7 +2,16 @@
 
 ## Seasons
 
-* Nothing here yet!
+### 2026
+
+* [2026_Swerve](https://github.com/RunnymedeRobotics1310/2026_Swerve) - Repository for our Swerve Drive Base (practice bot)
+
+### 2025
+
+* [2025_Robot](https://github.com/RunnymedeRobotics1310/2025_Robot) - Repository for our Swerve Drive Base (practice bot)
+* [2025_Swerve](https://github.com/RunnymedeRobotics1310/2025_Swerve) - Repository for our Swerve Drive Base (practice bot)
+* [2025_Shifty](https://github.com/RunnymedeRobotics1310/2025_Shifty) - Training Repo for Tank Drive Training Bot
+* [2025_Square](https://github.com/RunnymedeRobotics1310/2025_Square) - Training Repo for Tank Drive Training Bot 2
 
 ## Developer Setup
 
