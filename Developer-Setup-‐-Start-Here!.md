@@ -2,18 +2,17 @@
 
 ## Required Tools
 
+1. [Install WPILib](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) - Use the newest version available. When installing, choose the Install for Everyone option, and Install VSCode as well.
 1. [Install FRC Game Tools](https://www.ni.com/en/support/downloads/drivers/download.frc-game-tools.html)
-2. [Install WPILib](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) - Use the newest version available
-* When installing, choose the Install for Everyone option, and Install VSCode as well
-3. [Install Java 17 from Azul](https://www.azul.com/downloads/?version=java-17-lts&os=windows&package=jdk#zulu) - Choose the right one for your computer, likely the "x86 64-bit" one.
-4. [Install IntelliJ IDEA](https://www.jetbrains.com/idea/download/other.html) - Latest version, "Windows x64 (exe)"
-5. [Install Git for Windows](https://git-scm.com/downloads/win) - Latest "Windows/x64 Setup"
+1. [Install Java 17 from Azul](https://www.azul.com/downloads/?version=java-17-lts&os=windows&package=jdk#zulu) - Choose the right one for your computer, likely the "x86 64-bit" one.
+1. [Install IntelliJ IDEA](https://www.jetbrains.com/idea/download/other.html) - Latest version, "Windows x64 (exe)"
+1. [Install Git for Windows](https://git-scm.com/downloads/win) - Latest "Windows/x64 Setup"
 
 ## Optional Tools
 
 1. [CTRE Phoenix Tuner X](https://apps.microsoft.com/detail/9nvv4pwdw27z) - This is used to configure any CTRE hardware on the robot (cancoders, pigeon2, Talon FX, etc)
-2. [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client) - Used to configure REV hardware like Spark MAX, Spark FLEX, etc
-3. [Balena Etcher](https://docs.limelightvision.io/docs/resources/downloads#balena-etcher-flash-tool) - Used to update Limelight Vision firmware
+1. [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client) - Used to configure REV hardware like Spark MAX, Spark FLEX, etc
+1. [Balena Etcher](https://docs.limelightvision.io/docs/resources/downloads#balena-etcher-flash-tool) - Used to update Limelight Vision firmware
 
 ## Checkout some code
 
