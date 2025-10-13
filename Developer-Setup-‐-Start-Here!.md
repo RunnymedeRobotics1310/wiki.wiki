@@ -80,4 +80,8 @@
 
 <img width="1223" height="912" alt="CleanShot 2025-10-12 at 16 05 18" src="https://github.com/user-attachments/assets/59b91b58-3c9e-45d2-a96e-72ae004c90d2" />
 
+* This formatting setting also needs to be set for all future projects, so from the File menu, find `New Projects Setup` and `Settings for New Projects` and enable the same two settings:
+
+<img width="711" height="599" alt="CleanShot 2025-10-12 at 20 04 50" src="https://github.com/user-attachments/assets/042ac810-321a-4a87-94a8-ceb9dfb59f62" />
+
 * Setup is complete!
