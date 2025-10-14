@@ -23,4 +23,4 @@
 ### Advanced Topics
 
 * If you want to profile the code running on the robot, check out the [VisualVM](https://github.com/RunnymedeRobotics1310/wiki/wiki/Running-VisualVM-Profiler) Profiler page.
-* [Swerve Wheel Alignment] (https://github.com/RunnymedeRobotics1310/wiki/wiki/Swerve-Wheel-Alignment) (Work in Progress, check back later)
+* [Swerve Wheel Alignment](https://github.com/RunnymedeRobotics1310/wiki/wiki/Swerve-Wheel-Alignment) - (Work in Progress, check back later)
