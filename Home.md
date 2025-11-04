@@ -18,7 +18,7 @@
 ### Basic Topics
 
 * [Developer Machine Tool Installations](https://github.com/RunnymedeRobotics1310/wiki/wiki/Developer-Setup-%E2%80%90-Start-Here!) - Go here to setup a new computer for use as a 1310 Programming machine
-* [Using IntelliJ IDEA](https://github.com/RunnymedeRobotics1310/wiki/wiki/Using-IntelliJ-IDEA) - Go here to see how to setup your GutHub and Build/Deploy to robot from IntelliJ IDEA
+* [Using IntelliJ IDEA](https://github.com/RunnymedeRobotics1310/wiki/wiki/Using-IntelliJ-IDEA) - Go here to see how to setup your GitHub and Build/Deploy to robot from IntelliJ IDEA
 
 ### Advanced Topics
 
