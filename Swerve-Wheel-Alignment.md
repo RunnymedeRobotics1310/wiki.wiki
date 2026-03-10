@@ -8,7 +8,7 @@
 ![align](https://github.com/user-attachments/assets/980e85bb-5197-44f1-8365-9fe0080694d1)
 
 4. Power on the robot, plug into the rio, and open Phoenix Tuner X.
-5. Click on the absolute encoder and read the 'absolute position'.
+5. Click on the absolute encoder and read the `absolute position`.
 ![phoenixtunerx](https://github.com/user-attachments/assets/0ad14011-1e49-440c-b1e6-fbfdf906ffa5)
 
 6. In `SwerveConstants`, find the corresponding `ModuleConfig`.
