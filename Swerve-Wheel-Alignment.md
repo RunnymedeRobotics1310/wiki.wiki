@@ -1,5 +1,4 @@
-# WIP
-### Aligning Swerve Wheels
+# Aligning Swerve Wheels
 
 1. Power off the robot.
 2. Align the wheels so that the bevel gears face towards the right side of the robot.
